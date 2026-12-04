@@ -1274,10 +1274,10 @@ function dbg(text) {
 // === Body ===
 
 var ASM_CONSTS = {
-  8051760: () => { Module['emscripten_get_now_backup'] = performance.now; },  
- 8051815: ($0) => { performance.now = function() { return $0; }; },  
- 8051863: ($0) => { performance.now = function() { return $0; }; },  
- 8051911: () => { performance.now = Module['emscripten_get_now_backup']; }
+  8052800: () => { Module['emscripten_get_now_backup'] = performance.now; },  
+ 8052855: ($0) => { performance.now = function() { return $0; }; },  
+ 8052903: ($0) => { performance.now = function() { return $0; }; },  
+ 8052951: () => { performance.now = Module['emscripten_get_now_backup']; }
 };
 
 
@@ -17659,6 +17659,8 @@ var dynCall_viiiiifffi = Module["dynCall_viiiiifffi"] = createExportWrapper("dyn
 var dynCall_iiiffifffii = Module["dynCall_iiiffifffii"] = createExportWrapper("dynCall_iiiffifffii");
 /** @type {function(...*):?} */
 var dynCall_viiiiiiiiijii = Module["dynCall_viiiiiiiiijii"] = createExportWrapper("dynCall_viiiiiiiiijii");
+/** @type {function(...*):?} */
+var dynCall_vijjiii = Module["dynCall_vijjiii"] = createExportWrapper("dynCall_vijjiii");
 /** @type {function(...*):?} */
 var dynCall_iiifiiiiii = Module["dynCall_iiifiiiiii"] = createExportWrapper("dynCall_iiifiiiiii");
 /** @type {function(...*):?} */
